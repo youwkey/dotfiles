@@ -7,6 +7,7 @@
   - clone は `git clone` ではなく `ghq get <url>` を使う。置き場所は `~/devspace/ghq/<host>/<owner>/<repo>`（例: `~/devspace/ghq/github.com/<owner>/<repo>`）。ただし dotfiles だけは例外で `~/.dotfiles` に置く。
   - リポジトリの場所は `ghq list --full-path` で探す。
   - 例外: このPCだけで使い、どこにも push しないリポジトリは `~/devspace/local/` に置く（ghq 管理外）。ここのリポジトリには remote を追加せず、push もしない。
+- `~/docspace/`: 開発以外の個人的な書類や情報を管理するディレクトリ。開発用のリポジトリは置かない。用途ごとにサブディレクトリを分ける。
 - `~/.dotfiles/`: 設定ファイル（dotfiles）の管理場所。各ツールの設定は `init.sh` でシンボリックリンクを張って使う。
   - シェル、エディタ、ターミナルなどの設定を変えるときは、リンク先ではなく `~/.dotfiles` 側を編集する。
   - 新しいツールを入れるときは `~/.dotfiles/Brewfile` に追記する。
