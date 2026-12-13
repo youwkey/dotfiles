@@ -13,6 +13,7 @@ brew "fx"                # JSON TUI
 brew "mdcat"             # Markdownレンダラー
 brew "uv"                # Pythonツール(Claude Serena MCP用)
 brew "terminal-notifier" # MacOS通知ツール
+brew "gh"                # Github CLI
 
 #==================================================================================================
 # モダンCLI
