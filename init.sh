@@ -38,6 +38,8 @@ ln -sfn "$BASE/wezterm" "$XDG_CONFIG_HOME/wezterm"
 ln -sfn "$BASE/zed" "$XDG_CONFIG_HOME/zed"
 ln -sfn "$BASE/yazi" "$XDG_CONFIG_HOME/yazi"
 ln -sfn "$BASE/dbgate" "$HOME/.dbgate"
+mkdir -p "$HOME/.claude"
+ln -sfn "$BASE/claude/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
 
 # Setup mise
 mise use --global go@latest
